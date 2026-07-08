@@ -1,0 +1,9 @@
+pynput>=1.7.7
+scikit-learn>=1.4.0
+numpy>=1.26.0
+
+# Optional, for KOTE-based emotion inference.
+# Install these when you want the Hugging Face model instead of the built-in
+# lightweight Korean emotion lexicon fallback:
+# transformers>=4.42.0
+# torch>=2.3.0
